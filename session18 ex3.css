@@ -1,0 +1,63 @@
+body {
+    font-family: Arial;
+    background: white;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    border: 1px solid #eee;
+}
+
+.header {
+    background: #f44336;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.input-area {
+    margin-top: 20px;
+}
+
+.input-area input {
+    width: 60%;
+    padding: 10px;
+    border: none;
+}
+
+.input-area button {
+    padding: 10px 30px;
+    background: #ddd;
+    border: none;
+    cursor: pointer;
+}
+
+#todoList li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    background: #f8f8f8;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#todoList li:nth-child(odd) {
+    background: #ececec;
+}
+
+.check {
+    cursor: pointer;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    margin-left: auto;
+    color: red;
+    cursor: pointer;
+    font-weight: bold;
+}
